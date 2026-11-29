@@ -1,0 +1,18 @@
+# Keil MDK build products and local IDE state
+Objects/
+Listings/
+DebugConfig/
+RTE/_*/
+*.uvguix.*
+*.scvd
+*.dbgconf
+*.dbgconf.base@*
+
+# Python test environments and local editor files
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
